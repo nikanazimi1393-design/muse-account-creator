@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="راهنمای فارسی راه‌اندازی و پشتیبانی Muse">
+  <title>میوز | راهنمای دسترسی</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="میوز">muse<span>.</span></a>
+    <nav><a href="#how">نحوه کار</a><a href="#faq">سؤالات</a><a class="nav-cta" href="#request">ثبت درخواست</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><i></i> راهنمای فارسی Muse</div>
+      <h1>شروع تجربه‌ای ساده‌تر<br><span>با Muse</span></h1>
+      <p class="lead">برای راه‌اندازی حساب و استفاده از Muse راهنمایی بگیر. درخواستت را ثبت کن تا مراحل رسمی و قابل‌دسترس را به تو توضیح دهیم.</p>
+      <a class="button primary" href="#request">ثبت درخواست راهنمایی <b>←</b></a>
+      <div class="trust"><span>●</span> بدون دریافت رمز عبور یا کد تأیید شما</div>
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+    </section>
+    <section class="steps" id="how">
+      <div class="section-head"><span>فرایند ساده</span><h2>چطور کار می‌کند؟</h2></div>
+      <div class="cards">
+        <article class="card"><small>۰۱</small><h3>ثبت درخواست</h3><p>راه ارتباطی و موضوعی را که در آن به راهنمایی نیاز داری وارد کن.</p></article>
+        <article class="card"><small>۰۲</small><h3>بررسی درخواست</h3><p>درخواست بررسی می‌شود و راهکارهای رسمی و مجاز به تو اعلام خواهد شد.</p></article>
+        <article class="card"><small>۰۳</small><h3>دریافت راهنما</h3><p>مراحل راه‌اندازی و نکات امنیتی را دریافت می‌کنی.</p></article>
+      </div>
+    </section>
+    <section class="request" id="request">
+      <div><span class="section-tag">پشتیبانی</span><h2>درخواستت را ثبت کن</h2><p>اطلاعات تماس و توضیح کوتاهی از مشکلت بنویس. رمز حساب، کد یک‌بارمصرف یا اطلاعات پرداخت را وارد نکن.</p></div>
+      <form id="request-form">
+        <label for="email">ایمیل یا راه ارتباطی</label>
+        <input id="email" name="email" type="email" placeholder="name@example.com" required maxlength="254">
+        <label for="topic">موضوع درخواست</label>
+        <select id="topic" name="topic"><option value="setup">راهنمای راه‌اندازی</option><option value="access">مشکل دسترسی</option><option value="other">موضوع دیگر</option></select>
+        <label for="details">توضیحات</label>
+        <textarea id="details" name="details" rows="4" placeholder="توضیح بده در کدام مرحله به مشکل خورده‌ای..." required maxlength="1500"></textarea>
+        <button class="button primary" type="submit">ثبت درخواست <b>←</b></button>
+        <p id="form-message" class="form-message" role="status">این نسخه نمایشی است؛ ارسال درخواست هنوز فعال نشده است.</p>
+      </form>
+    </section>
+    <section class="faq" id="faq"><span class="section-tag">پاسخ سریع</span><h2>سؤالات متداول</h2>
+      <details><summary>آیا این سایت رمز حساب من را می‌خواهد؟</summary><p>خیر. هیچ‌وقت رمز عبور، کد تأیید یا کد بازیابی را در این سایت وارد نکن.</p></details>
+      <details><summary>آیا سایت خودش حساب Muse می‌سازد؟</summary><p>در حال حاضر خیر. ایجاد خودکار حساب تنها با API یا مجوز رسمی Meta و مطابق شرایط آن قابل بررسی است.</p></details>
+      <details><summary>آیا ثبت درخواست به معنی تضمین دسترسی است؟</summary><p>خیر. امکان استفاده از Muse به شرایط و سیاست‌های رسمی ارائه‌دهنده بستگی دارد.</p></details>
+    </section>
+  </main>
+  <footer><a class="brand" href="#">muse<span>.</span></a><p>یک پروژه مستقل؛ وابسته یا مورد تأیید Meta نیست.</p><small>© ۲۰۲۶ Muse Account Assistant</small></footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
